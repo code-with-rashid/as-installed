@@ -117,7 +117,7 @@ Copy-Item -Recurse "$env:TEMP\as-installed\skills\as-installed" "$HOME\.agents\s
 
 Or straight from the repo:
 
-- GitHub CLI 2.90+, any of these tools:
+- GitHub CLI 2.106+ (security fixes for `gh skill`), any of these tools:
   `gh skill install code-with-rashid/as-installed as-installed --agent <tool> --scope user`
   (`<tool>` is e.g. `github-copilot`, `codex`, `cursor`, `gemini-cli`, `antigravity-cli`, `claude-code`).
 - Gemini CLI: `gemini skills install https://github.com/code-with-rashid/as-installed.git --path skills/as-installed`
